@@ -4,7 +4,7 @@ An evolving RPG demo built with **Unreal Engine 5.7** and [Ultimate Stats Framew
 
 ## Gameplay Preview
 
-[![RPG Demo gameplay preview](Thumbnail/gameplay-preview-cover.jpg)](https://www.youtube.com/watch?v=xwP_J_eXvKc&t=1s)
+[![RPG Demo gameplay preview](Thumbnail/gameplay-preview-v5-0209.jpg)](https://www.youtube.com/watch?v=xwP_J_eXvKc&t=1s)
 
 [Watch the RPG Demo on YouTube](https://www.youtube.com/watch?v=xwP_J_eXvKc&t=1s) · Gameplay showcase: 0:01–2:16
 
